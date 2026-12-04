@@ -17,7 +17,11 @@
     </style>
 </head>
 <body>
-    <nav><a asp-controller="Categories" asp-action="Index">FoodHub Categories</a></nav>
+    <nav>
+        <a asp-area="" asp-controller="Categories" asp-action="Index">Categories</a>
+        <a asp-area="" asp-controller="Restaurants" asp-action="Index">Restaurants</a>
+        <a asp-area="Admin" asp-controller="Dashboard" asp-action="Index">Admin Dashboard</a>
+    </nav>
     <main>
         @RenderBody()
     </main>

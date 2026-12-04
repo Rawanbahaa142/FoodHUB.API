@@ -1,0 +1,26 @@
+@model FOODHUB.ViewModels.RestaurantFormViewModel
+@{
+    var actionName = Model.Id == 0 ? "Create" : "Edit";
+}
+
+<form asp-action="@actionName" asp-route-id="@Model.Id" method="post">
+    <input asp-for="Id" type="hidden" />
+    <div asp-validation-summary="ModelOnly"></div>
+
+    <label asp-for="Name"></label>
+    <input asp-for="Name" />
+    <span asp-validation-for="Name"></span>
+
+    <label asp-for="Address"></label>
+    <input asp-for="Address" />
+    <span asp-validation-for="Address"></span>
+
+    <label asp-for="CategoryId"></label>
+    <select asp-for="CategoryId" asp-items="Model.Categories">
+        <option value="0">Select a category</option>
+    </select>
+    <span asp-validation-for="CategoryId"></span>
+
+    <button type="submit">@(Model.Id == 0 ? "Create" : "Save")</button>
+</form>
+<partial name="_ValidationScriptsPartial" />

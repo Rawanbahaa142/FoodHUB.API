@@ -1,0 +1,8 @@
+﻿@model FOODHUB.ViewModels.RestaurantFormViewModel
+@{
+    ViewData["Title"] = "Create Restaurant";
+}
+
+<h1>Create Restaurant</h1>
+<partial name="_RestaurantForm" model="Model" />
+<p><a asp-action="Index">Back to restaurants</a></p>

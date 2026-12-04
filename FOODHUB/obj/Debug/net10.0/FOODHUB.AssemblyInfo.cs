@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FOODHUB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4467f10887792adb8fbe9c149c766c9ac9582b4")]
 [assembly: System.Reflection.AssemblyProductAttribute("FOODHUB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FOODHUB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

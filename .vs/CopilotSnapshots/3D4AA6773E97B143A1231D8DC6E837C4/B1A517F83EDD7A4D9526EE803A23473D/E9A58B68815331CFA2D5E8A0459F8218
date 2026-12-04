@@ -1,0 +1,24 @@
+﻿@model IEnumerable<FOODHUB.Models.Restaurant>
+@{
+    ViewData["Title"] = "Restaurants";
+}
+
+<h1>Restaurants</h1>
+<p><a asp-area="" asp-action="Create">Add a restaurant</a></p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Category</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var restaurant in Model)
+    {
+        <partial name="_RestaurantListItem" model="restaurant" />
+    }
+    </tbody>
+</table>

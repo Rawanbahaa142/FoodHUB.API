@@ -3,20 +3,80 @@
   "WorkspaceRootPath": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\restaurants\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\restaurants\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\restaurants\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\restaurants\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\restaurants\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\restaurants\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\restaurants\\_restaurantlistitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\restaurants\\_restaurantlistitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\restaurants\\_restaurantform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\restaurants\\_restaurantform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\restaurants\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\restaurants\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\restaurants\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\restaurants\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\restaurants\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\restaurants\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\viewmodels\\restaurantformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\viewmodels\\restaurantformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\filters\\restaurantloggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\filters\\restaurantloggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\foodhub.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\foodhub.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\data\\foodhubdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\data\\foodhubdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\foodhub.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\foodhub.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -33,10 +93,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|solutionrelative:foodhub\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9F723DC2-51A3-D09C-9D7A-94AB07499DB1}|FOODHUB\\FOODHUB.csproj|d:\\projects\\depi_fullstack\\akla henea\\foodhub\\foodhub\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -74,27 +130,83 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "FOODHUB\\Views\\_ViewImports.cshtml",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "FOODHUB\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Delete.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Restaurants\\Delete.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Delete.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Restaurants\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T11:34:59.017Z",
+              "WhenOpened": "2026-12-04T14:00:31.289Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Restaurants\\Edit.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Edit.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Restaurants\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T14:00:31.381Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Details.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Restaurants\\Details.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Details.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Restaurants\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T14:00:31.566Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FOODHUB\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T14:00:36.013Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "FOODHUB\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T14:00:36.207Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "FOODHUB\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "FOODHUB\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-03T11:34:58.934Z",
               "EditorCaption": "",
@@ -103,112 +215,56 @@
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "FOODHUB\\Controllers\\CategoriesController.cs",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Controllers\\CategoriesController.cs",
-              "RelativeToolTip": "FOODHUB\\Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T11:34:44.005Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Restaurant.cs",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Models\\Restaurant.cs",
-              "RelativeDocumentMoniker": "FOODHUB\\Models\\Restaurant.cs",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Models\\Restaurant.cs",
-              "RelativeToolTip": "FOODHUB\\Models\\Restaurant.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T11:34:43.932Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Category.cs",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Models\\Category.cs",
-              "RelativeDocumentMoniker": "FOODHUB\\Models\\Category.cs",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Models\\Category.cs",
-              "RelativeToolTip": "FOODHUB\\Models\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T11:34:43.859Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\appsettings.json",
-              "RelativeDocumentMoniker": "FOODHUB\\appsettings.json",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\appsettings.json",
-              "RelativeToolTip": "FOODHUB\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-03T11:34:25.844Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Details.cshtml",
-              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Details.cshtml",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Details.cshtml",
-              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Details.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Title": "_RestaurantListItem.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\_RestaurantListItem.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Restaurants\\_RestaurantListItem.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\_RestaurantListItem.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Restaurants\\_RestaurantListItem.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T11:35:00.353Z",
+              "WhenOpened": "2026-12-04T14:00:31.09Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Delete.cshtml",
-              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Delete.cshtml",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Delete.cshtml",
-              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "_RestaurantForm.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\_RestaurantForm.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Restaurants\\_RestaurantForm.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\_RestaurantForm.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Restaurants\\_RestaurantForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T11:35:00.222Z",
+              "WhenOpened": "2026-12-04T14:00:30.218Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Edit.cshtml",
-              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Edit.cshtml",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Edit.cshtml",
-              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Restaurants\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Restaurants\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T11:35:00.049Z",
+              "WhenOpened": "2026-12-04T14:00:30.907Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 9,
               "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Create.cshtml",
-              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Create.cshtml",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Create.cshtml",
-              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Create.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Restaurants\\Create.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Create.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Restaurants\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T11:34:59.348Z",
+              "WhenOpened": "2026-12-04T14:00:31.474Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -216,19 +272,89 @@
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Index.cshtml",
-              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Index.cshtml",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Index.cshtml",
-              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Index.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Restaurants\\Index.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Restaurants\\Index.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Restaurants\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T11:34:59.233Z",
+              "WhenOpened": "2026-12-04T14:00:31.189Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
+              "Title": "RestaurantsController.cs",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Controllers\\RestaurantsController.cs",
+              "RelativeDocumentMoniker": "FOODHUB\\Controllers\\RestaurantsController.cs",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Controllers\\RestaurantsController.cs",
+              "RelativeToolTip": "FOODHUB\\Controllers\\RestaurantsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:00:16.151Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RestaurantFormViewModel.cs",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\ViewModels\\RestaurantFormViewModel.cs",
+              "RelativeDocumentMoniker": "FOODHUB\\ViewModels\\RestaurantFormViewModel.cs",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\ViewModels\\RestaurantFormViewModel.cs",
+              "RelativeToolTip": "FOODHUB\\ViewModels\\RestaurantFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:00:16.05Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RestaurantLoggingFilter.cs",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Filters\\RestaurantLoggingFilter.cs",
+              "RelativeDocumentMoniker": "FOODHUB\\Filters\\RestaurantLoggingFilter.cs",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Filters\\RestaurantLoggingFilter.cs",
+              "RelativeToolTip": "FOODHUB\\Filters\\RestaurantLoggingFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:00:15.916Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "FOODHUB\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "FOODHUB\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:00:15.755Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Program.cs",
+              "RelativeDocumentMoniker": "FOODHUB\\Program.cs",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Program.cs",
+              "RelativeToolTip": "FOODHUB\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:34:24.378Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "FoodHubDbContext.cs",
               "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Data\\FoodHubDbContext.cs",
               "RelativeDocumentMoniker": "FOODHUB\\Data\\FoodHubDbContext.cs",
@@ -242,7 +368,137 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 19,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "FOODHUB\\Models\\Category.cs",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Models\\Category.cs",
+              "RelativeToolTip": "FOODHUB\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:34:43.859Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Models\\Restaurant.cs",
+              "RelativeDocumentMoniker": "FOODHUB\\Models\\Restaurant.cs",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Models\\Restaurant.cs",
+              "RelativeToolTip": "FOODHUB\\Models\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:34:43.932Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "FOODHUB\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "FOODHUB\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:34:44.005Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T11:34:59.017Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\appsettings.json",
+              "RelativeDocumentMoniker": "FOODHUB\\appsettings.json",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\appsettings.json",
+              "RelativeToolTip": "FOODHUB\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-03T11:34:25.844Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Details.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Details.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Details.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T11:35:00.353Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T11:35:00.222Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T11:35:00.049Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T11:34:59.348Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "FOODHUB\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "FOODHUB\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T11:34:59.233Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "FOODHUB\\Views\\_ViewStart.cshtml",
@@ -251,26 +507,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-03T11:34:58.463Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Program.cs",
-              "RelativeDocumentMoniker": "FOODHUB\\Program.cs",
-              "ToolTip": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\Program.cs",
-              "RelativeToolTip": "FOODHUB\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T11:34:24.378Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 18,
               "Title": "FOODHUB",
               "DocumentMoniker": "D:\\Projects\\DEPI_FullStack\\Akla Henea\\FOODHUB\\FOODHUB\\FOODHUB.csproj",
               "RelativeDocumentMoniker": "FOODHUB\\FOODHUB.csproj",
@@ -279,7 +520,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-03T11:34:22.779Z",
-              "EditorCaption": "",
               "OwnerCaption": "FOODHUB"
             }
           ]

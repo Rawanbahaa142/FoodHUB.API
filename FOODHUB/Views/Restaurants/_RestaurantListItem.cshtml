@@ -1,0 +1,11 @@
+@model FOODHUB.Models.Restaurant
+<tr>
+    <td>@Model.Name</td>
+    <td>@Model.Address</td>
+    <td>@Model.Category?.Name</td>
+    <td>
+        <a asp-area="" asp-controller="Restaurants" asp-action="Details" asp-route-id="@Model.Id">Details</a>
+        <a asp-area="" asp-controller="Restaurants" asp-action="Edit" asp-route-id="@Model.Id">Edit</a>
+        <a asp-area="" asp-controller="Restaurants" asp-action="Delete" asp-route-id="@Model.Id">Delete</a>
+    </td>
+</tr>

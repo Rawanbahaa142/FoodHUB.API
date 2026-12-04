@@ -1,0 +1,15 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<h1>Admin Dashboard</h1>
+<p>Welcome to the FoodHub administration area.</p>
+<ul>
+    <li>Categories: @ViewBag.CategoryCount</li>
+    <li>Restaurants: @ViewBag.RestaurantCount</li>
+</ul>
+<p>
+    <a asp-area="" asp-controller="Categories" asp-action="Index">Manage categories</a>
+    <a asp-area="" asp-controller="Restaurants" asp-action="Index">Manage restaurants</a>
+</p>

@@ -78,3 +78,4 @@ D:\Projects\DEPI_FullStack\Akla Henea\FOODHUB\FOODHUB\obj\Debug\net10.0\refint\F
 D:\Projects\DEPI_FullStack\Akla Henea\FOODHUB\FOODHUB\obj\Debug\net10.0\FOODHUB.pdb
 D:\Projects\DEPI_FullStack\Akla Henea\FOODHUB\FOODHUB\obj\Debug\net10.0\FOODHUB.genruntimeconfig.cache
 D:\Projects\DEPI_FullStack\Akla Henea\FOODHUB\FOODHUB\obj\Debug\net10.0\ref\FOODHUB.dll
+D:\Projects\DEPI_FullStack\Akla Henea\FOODHUB\FOODHUB\obj\Debug\net10.0\FOODHUB.sourcelink.json

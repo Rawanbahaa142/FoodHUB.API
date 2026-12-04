@@ -1,0 +1,12 @@
+@model FOODHUB.Models.Restaurant
+@{
+    ViewData["Title"] = "Delete Restaurant";
+}
+
+<h1>Delete Restaurant</h1>
+<p>Are you sure you want to delete <strong>@Model.Name</strong>?</p>
+<p>@Model.Address - @Model.Category?.Name</p>
+<form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <button type="submit">Delete</button>
+    <a asp-action="Index">Cancel</a>
+</form>
